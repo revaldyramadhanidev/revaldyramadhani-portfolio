@@ -357,7 +357,6 @@ const selectedProjects = projectOrder
 
 // =========================================
 // SOCIAL LINKS
-// LinkedIn sementara disembunyikan sampai profil siap dipublikasikan.
 // =========================================
 
 const socialLinks = [
