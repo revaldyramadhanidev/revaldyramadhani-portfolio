@@ -1,4 +1,4 @@
-
+import { Analytics } from '@vercel/analytics/react';
 import { useEffect } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 
@@ -113,21 +113,25 @@ function AppRoutes() {
           element={<TalentTrackPreview />}
         />
 
-       {/* HRIS SHOWCASE */}
-        <Route path="/preweb/hris" 
-        element={<HRISPreview />} />
+        {/* HRIS SHOWCASE */}
+        <Route
+          path="/preweb/hris"
+          element={<HRISPreview />}
+        />
 
         {/* SISTEM KEUANGAN SHOWCASE */}
-        <Route path="/preweb/sistem-keuangan"
-        element={<SistemKeuanganPreview />} />
+        <Route
+          path="/preweb/sistem-keuangan"
+          element={<SistemKeuanganPreview />}
+        />
 
         {/* RESTO SHOWCASE */}
         <Route
-  path="/preweb/resto"
-  element={<RestoPreview />}
-/>
+          path="/preweb/resto"
+          element={<RestoPreview />}
+        />
 
-        {/* FIGMA — CONTENT TO BE ADDED */}
+        {/* FIGMA */}
         <Route
           path="/figma"
           element={<Figma />}
@@ -151,6 +155,9 @@ function App() {
   return (
     <LanguageProvider>
       <AppRoutes />
+
+      {/* VERCEL WEB ANALYTICS */}
+      <Analytics />
     </LanguageProvider>
   )
 }
